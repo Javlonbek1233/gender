@@ -1,0 +1,6 @@
+{
+  "name": "Garden Cafe",
+  "description": "An immersive digital sensory garden cafe experience with lush greenery, peaceful natural soundscapes, handcrafted coffees, and an AI Garden Sommelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
